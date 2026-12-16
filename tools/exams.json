@@ -1,0 +1,68 @@
+[
+ {
+  "id": "R7",
+  "label": "令和7年度",
+  "pass": 33
+ },
+ {
+  "id": "R6",
+  "label": "令和6年度",
+  "pass": 37
+ },
+ {
+  "id": "R5",
+  "label": "令和5年度",
+  "pass": 36
+ },
+ {
+  "id": "R4",
+  "label": "令和4年度",
+  "pass": 36
+ },
+ {
+  "id": "R3-12",
+  "label": "令和3年度（12月）",
+  "pass": 34
+ },
+ {
+  "id": "R3-10",
+  "label": "令和3年度（10月）",
+  "pass": 34
+ },
+ {
+  "id": "R2-12",
+  "label": "令和2年度（12月）",
+  "pass": 36,
+  "extra": true
+ },
+ {
+  "id": "R2-10",
+  "label": "令和2年度（10月）",
+  "pass": 38,
+  "extra": true
+ },
+ {
+  "id": "R1",
+  "label": "令和元年度",
+  "pass": 35,
+  "extra": true
+ },
+ {
+  "id": "H30",
+  "label": "平成30年度",
+  "pass": 37,
+  "extra": true
+ },
+ {
+  "id": "H29",
+  "label": "平成29年度",
+  "pass": 35,
+  "extra": true
+ },
+ {
+  "id": "H28",
+  "label": "平成28年度",
+  "pass": 35,
+  "extra": true
+ }
+]
