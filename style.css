@@ -243,6 +243,10 @@ kbd {
   .grid { grid-template-columns: repeat(8, 1fr); }
   /* 解いた割合は2行目に回して、表を画面の幅に収める */
   .seen-pct { display: block; }
+  /* スマホでは余白を詰めて、問題文と選択肢の文字の幅を広く取る */
+  main { padding: 14px 10px 60px; }
+  .card { padding: 14px 12px; }
+  .choice { grid-template-columns: 2.2em minmax(0, 1fr) auto; gap: 4px; padding: 8px 8px; }
 }
 
 /* 学習時間 */
